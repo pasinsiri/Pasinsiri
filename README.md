@@ -12,7 +12,6 @@ I research how investment strategies are built (factor exposures, risk, index me
 ### Featured projects
 | Project | What it does |
 |---|---|
-| [bond-etf-rate-sensitivity](link) | How US Treasury yield changes feed through to bond ETFs of different durations |
 | [quant-investment](https://github.com/pasinsiri/quant-investment) | Financial and economic data collection, visualisation and return analysis |
 | [sec-filings-summarizer](https://github.com/pasinsiri/sec-filings-summarizer) | Extracts and summarises 10-K and 10-Q filings with Python and LLMs |
 | [ai-stock-summary](https://github.com/pasinsiri/ai-stock-summary) | Agentic workflow that combines stock scores and news into written summaries |
